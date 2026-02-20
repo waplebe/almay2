@@ -1,0 +1,19 @@
+{
+  "name": "almay2",
+  "version": "2.0.0",
+  "description": "SIMBIOZ Almay2 — живое нейросознание, сфера присутствия",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "tunnel": "lt --port 3001"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "devDependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}
